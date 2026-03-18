@@ -1,0 +1,286 @@
+Date,Category,Payment_Mode,Amount
+2025-10-01,Food,UPI,278.0
+2025-10-01,Food,Credit Card,154.0
+2025-10-02,Food,UPI,384.0
+2025-10-02,Food,Credit Card,248.0
+2025-10-02,Food,Credit Card,223.0
+2025-10-02,Bills,UPI,1013.0
+2025-10-03,Entertainment,UPI,107.0
+2025-10-03,Bills,Net Banking,878.0
+2025-10-04,Food,Cash,354.0
+2025-10-04,Entertainment,UPI,764.0
+2025-10-05,Other,Debit Card,599.0
+2025-10-06,Health,Cash,2225.0
+2025-10-07,Bills,Net Banking,378.0
+2025-10-07,Entertainment,UPI,1184.0
+2025-10-08,Transport,Cash,198.0
+2025-10-08,Food,Credit Card,336.0
+2025-10-08,Food,Credit Card,754.0
+2025-10-08,Food,Credit Card,537.0
+2025-10-09,Food,Credit Card,353.0
+2025-10-09,Bills,UPI,673.0
+2025-10-09,Entertainment,UPI,954.0
+2025-10-10,Entertainment,UPI,541.0
+2025-10-10,Food,Credit Card,759.0
+2025-10-10,Transport,Cash,273.0
+2025-10-11,Food,Credit Card,181.0
+2025-10-11,Shopping,Net Banking,936.0
+2025-10-12,Transport,UPI,399.0
+2025-10-13,Food,UPI,114.0
+2025-10-13,Food,Credit Card,195.0
+2025-10-14,Food,Cash,355.0
+2025-10-15,Other,Cash,1298.0
+2025-10-15,Bills,Debit Card,495.0
+2025-10-16,Entertainment,Credit Card,474.0
+2025-10-16,Transport,Debit Card,198.0
+2025-10-16,Other,Debit Card,432.0
+2025-10-17,Shopping,Net Banking,498.0
+2025-10-17,Food,Credit Card,540.0
+2025-10-17,Food,UPI,349.0
+2025-10-18,Shopping,UPI,202.0
+2025-10-18,Shopping,UPI,513.0
+2025-10-19,Transport,Debit Card,51.0
+2025-10-19,Other,UPI,174.0
+2025-10-20,Other,Cash,822.0
+2025-10-20,Food,Credit Card,422.0
+2025-10-20,Food,Credit Card,460.0
+2025-10-21,Food,Credit Card,468.0
+2025-10-22,Bills,Debit Card,978.0
+2025-10-22,Health,UPI,1151.0
+2025-10-23,Food,UPI,126.0
+2025-10-23,Health,Credit Card,652.0
+2025-10-27,Shopping,UPI,980.0
+2025-10-28,Food,Credit Card,754.0
+2025-10-29,Food,Cash,421.0
+2025-10-29,Food,Cash,150.0
+2025-10-30,Transport,UPI,350.0
+2025-10-31,Other,UPI,193.0
+2025-10-31,Bills,Net Banking,1661.0
+2025-11-02,Food,UPI,260.0
+2025-11-03,Other,Cash,848.0
+2025-11-04,Shopping,Credit Card,241.0
+2025-11-04,Other,Cash,1281.0
+2025-11-05,Shopping,Credit Card,2621.0
+2025-11-08,Entertainment,Cash,414.0
+2025-11-08,Other,Debit Card,1493.0
+2025-11-08,Bills,Net Banking,1127.0
+2025-11-09,Health,UPI,1401.0
+2025-11-09,Transport,Cash,49.0
+2025-11-09,Shopping,Credit Card,2588.0
+2025-11-11,Other,Cash,149.0
+2025-11-11,Bills,Net Banking,700.0
+2025-11-12,Shopping,Credit Card,1821.0
+2025-11-12,Health,UPI,1106.0
+2025-11-12,Shopping,UPI,1086.0
+2025-11-12,Food,UPI,596.0
+2025-11-13,Food,Cash,545.0
+2025-11-14,Entertainment,Credit Card,180.0
+2025-11-15,Food,Credit Card,467.0
+2025-11-16,Other,UPI,1325.0
+2025-11-16,Food,Credit Card,395.0
+2025-11-16,Bills,Debit Card,1340.0
+2025-11-17,Bills,Debit Card,1243.0
+2025-11-17,Food,Cash,712.0
+2025-11-20,Food,Credit Card,515.0
+2025-11-20,Transport,Cash,284.0
+2025-11-21,Food,UPI,734.0
+2025-11-21,Food,Cash,385.0
+2025-11-22,Food,UPI,785.0
+2025-11-23,Transport,UPI,34.0
+2025-11-24,Bills,Net Banking,553.0
+2025-11-24,Entertainment,UPI,741.0
+2025-11-24,Transport,Cash,45.0
+2025-11-24,Other,Cash,1204.0
+2025-11-25,Food,UPI,260.0
+2025-11-25,Transport,Cash,237.0
+2025-11-25,Other,Cash,1137.0
+2025-11-25,Other,Cash,1465.0
+2025-11-26,Food,Cash,610.0
+2025-11-26,Entertainment,Cash,553.0
+2025-11-26,Other,UPI,1226.0
+2025-11-26,Food,Cash,585.0
+2025-11-27,Other,UPI,373.0
+2025-11-27,Transport,UPI,334.0
+2025-11-27,Food,Cash,555.0
+2025-11-27,Transport,Cash,350.0
+2025-11-28,Shopping,Net Banking,2103.0
+2025-12-01,Other,Debit Card,105.0
+2025-12-01,Transport,Cash,300.0
+2025-12-02,Other,Debit Card,218.0
+2025-12-05,Shopping,Net Banking,2458.0
+2025-12-06,Bills,Net Banking,919.0
+2025-12-06,Other,Debit Card,1385.0
+2025-12-07,Bills,UPI,811.0
+2025-12-07,Bills,Debit Card,855.0
+2025-12-08,Food,Cash,383.0
+2025-12-09,Other,UPI,942.0
+2025-12-09,Transport,Cash,338.0
+2025-12-10,Transport,Debit Card,245.0
+2025-12-11,Transport,Debit Card,280.0
+2025-12-12,Other,Cash,1204.0
+2025-12-12,Bills,Debit Card,782.0
+2025-12-13,Entertainment,Cash,926.0
+2025-12-14,Food,Cash,113.0
+2025-12-14,Health,Cash,1944.0
+2025-12-15,Health,UPI,567.0
+2025-12-16,Transport,Debit Card,85.0
+2025-12-18,Entertainment,Credit Card,217.0
+2025-12-18,Food,Credit Card,659.0
+2025-12-18,Shopping,Credit Card,341.0
+2025-12-19,Food,Cash,176.0
+2025-12-19,Bills,Debit Card,1979.0
+2025-12-19,Transport,Cash,309.0
+2025-12-19,Health,UPI,1826.0
+2025-12-20,Transport,Cash,89.0
+2025-12-20,Shopping,Net Banking,2305.0
+2025-12-20,Food,Cash,640.0
+2025-12-23,Food,Credit Card,310.0
+2025-12-26,Food,Cash,234.0
+2025-12-27,Transport,Cash,107.0
+2025-12-28,Other,Debit Card,78.0
+2025-12-28,Transport,Cash,32.0
+2025-12-29,Transport,Cash,360.0
+2025-12-30,Bills,Net Banking,1660.0
+2025-12-30,Shopping,UPI,964.0
+2026-01-01,Bills,Net Banking,987.0
+2026-01-02,Other,Debit Card,1472.0
+2026-01-02,Food,Credit Card,364.0
+2026-01-02,Bills,UPI,443.0
+2026-01-03,Food,UPI,353.0
+2026-01-04,Other,UPI,453.0
+2026-01-05,Food,Credit Card,94.0
+2026-01-07,Food,Credit Card,129.0
+2026-01-07,Food,UPI,102.0
+2026-01-07,Food,UPI,95.0
+2026-01-07,Food,UPI,421.0
+2026-01-07,Shopping,Net Banking,810.0
+2026-01-08,Transport,Debit Card,254.0
+2026-01-09,Entertainment,Credit Card,280.0
+2026-01-09,Food,Cash,98.0
+2026-01-09,Health,Cash,2279.0
+2026-01-10,Food,Credit Card,577.0
+2026-01-10,Food,Cash,582.0
+2026-01-11,Food,UPI,788.0
+2026-01-11,Transport,Cash,188.0
+2026-01-13,Food,Cash,382.0
+2026-01-13,Food,Credit Card,772.0
+2026-01-14,Shopping,Credit Card,628.0
+2026-01-14,Bills,UPI,1941.0
+2026-01-14,Health,Cash,2307.0
+2026-01-14,Shopping,Net Banking,2512.0
+2026-01-15,Other,Cash,1255.0
+2026-01-16,Shopping,Net Banking,2301.0
+2026-01-17,Food,UPI,693.0
+2026-01-18,Food,Credit Card,281.0
+2026-01-19,Food,UPI,87.0
+2026-01-19,Food,Cash,598.0
+2026-01-19,Shopping,UPI,873.0
+2026-01-20,Shopping,Credit Card,2420.0
+2026-01-20,Food,UPI,371.0
+2026-01-21,Health,UPI,1236.0
+2026-01-22,Other,UPI,848.0
+2026-01-23,Food,UPI,261.0
+2026-01-23,Bills,Debit Card,836.0
+2026-01-23,Shopping,Credit Card,2334.0
+2026-01-24,Food,Credit Card,505.0
+2026-01-24,Health,Credit Card,2453.0
+2026-01-25,Transport,UPI,292.0
+2026-01-26,Other,Debit Card,852.0
+2026-01-27,Health,Credit Card,1907.0
+2026-01-27,Other,UPI,882.0
+2026-01-27,Shopping,Credit Card,1154.0
+2026-01-27,Food,UPI,700.0
+2026-01-28,Transport,Debit Card,57.0
+2026-01-28,Bills,Debit Card,558.0
+2026-01-28,Other,Cash,174.0
+2026-01-30,Health,Credit Card,1998.0
+2026-01-30,Entertainment,Credit Card,518.0
+2026-01-30,Food,Cash,504.0
+2026-01-31,Health,Credit Card,1876.0
+2026-01-31,Health,Credit Card,735.0
+2026-02-04,Health,Credit Card,799.0
+2026-02-04,Food,Cash,284.0
+2026-02-06,Food,Credit Card,650.0
+2026-02-07,Transport,Debit Card,231.0
+2026-02-07,Food,UPI,271.0
+2026-02-07,Food,Cash,199.0
+2026-02-08,Other,UPI,687.0
+2026-02-08,Bills,UPI,1490.0
+2026-02-09,Shopping,Credit Card,425.0
+2026-02-09,Other,Debit Card,1115.0
+2026-02-10,Food,Credit Card,773.0
+2026-02-11,Food,Cash,631.0
+2026-02-11,Health,Credit Card,1931.0
+2026-02-12,Bills,Net Banking,1857.0
+2026-02-12,Other,UPI,682.0
+2026-02-13,Shopping,UPI,1343.0
+2026-02-13,Bills,UPI,1758.0
+2026-02-13,Transport,Debit Card,213.0
+2026-02-13,Other,Debit Card,1230.0
+2026-02-13,Food,Cash,143.0
+2026-02-14,Transport,UPI,220.0
+2026-02-14,Bills,UPI,1222.0
+2026-02-14,Food,Credit Card,453.0
+2026-02-15,Entertainment,Cash,324.0
+2026-02-15,Food,Credit Card,287.0
+2026-02-16,Food,UPI,534.0
+2026-02-16,Bills,Net Banking,828.0
+2026-02-17,Food,UPI,794.0
+2026-02-17,Shopping,Credit Card,529.0
+2026-02-18,Bills,UPI,1165.0
+2026-02-18,Transport,Cash,209.0
+2026-02-19,Shopping,Net Banking,1274.0
+2026-02-20,Other,UPI,1303.0
+2026-02-20,Entertainment,Credit Card,1040.0
+2026-02-21,Entertainment,Credit Card,411.0
+2026-02-22,Bills,UPI,1771.0
+2026-02-23,Transport,Debit Card,234.0
+2026-02-23,Transport,UPI,375.0
+2026-02-24,Food,Cash,356.0
+2026-02-24,Food,Credit Card,616.0
+2026-02-24,Other,Debit Card,603.0
+2026-02-24,Entertainment,UPI,817.0
+2026-02-24,Shopping,Net Banking,304.0
+2026-02-25,Transport,Cash,67.0
+2026-02-25,Food,UPI,736.0
+2026-02-25,Bills,Debit Card,997.0
+2026-02-25,Other,UPI,159.0
+2026-02-25,Transport,Debit Card,286.0
+2026-02-27,Bills,UPI,1207.0
+2026-02-28,Shopping,Net Banking,1715.0
+2026-02-28,Food,Cash,534.0
+2026-02-28,Other,UPI,1133.0
+2026-03-01,Bills,Net Banking,471.0
+2026-03-01,Bills,Net Banking,1836.0
+2026-03-02,Food,Cash,338.0
+2026-03-04,Shopping,Credit Card,2419.0
+2026-03-04,Food,Cash,519.0
+2026-03-05,Food,UPI,737.0
+2026-03-05,Food,Cash,539.0
+2026-03-06,Food,Cash,659.0
+2026-03-08,Health,Cash,1633.0
+2026-03-09,Shopping,UPI,1046.0
+2026-03-09,Other,UPI,205.0
+2026-03-10,Health,Cash,2482.0
+2026-03-10,Food,Cash,678.0
+2026-03-11,Shopping,Net Banking,2120.0
+2026-03-12,Other,UPI,1130.0
+2026-03-12,Entertainment,Credit Card,353.0
+2026-03-12,Food,Cash,217.0
+2026-03-12,Bills,Debit Card,1526.0
+2026-03-12,Bills,Net Banking,533.0
+2026-03-13,Health,Cash,841.0
+2026-03-13,Food,UPI,343.0
+2026-03-13,Food,Credit Card,292.0
+2026-03-13,Transport,Debit Card,104.0
+2026-03-14,Shopping,Credit Card,963.0
+2026-03-15,Shopping,Net Banking,2458.0
+2026-03-15,Other,UPI,1216.0
+2026-03-16,Food,Credit Card,776.0
+2026-03-16,Bills,Debit Card,1966.0
+2026-03-16,Transport,UPI,323.0
+2026-03-16,Food,Cash,169.0
+2026-03-16,Bills,Debit Card,1443.0
+2026-03-17,Health,UPI,992.0
+2026-03-17,Food,UPI,100.0
+2026-03-18,Shopping,Credit Card,1000.0
